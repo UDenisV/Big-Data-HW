@@ -1,0 +1,11 @@
+/.venv*/
+/.runtime/
+/tmp/
+/data/downloads/
+/data/extracted/
+/outputs/
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.session
+*.session-journal
+.env
