@@ -2,7 +2,11 @@
 /.runtime/
 /tmp/
 /data/downloads/
-/data/extracted/
+/data/extracted/*
+!/data/extracted/telegram/
+/data/extracted/telegram/*
+!/data/extracted/telegram/result_*.json
+/data/БД.zip
 /outputs/
 **/.ipynb_checkpoints/
 **/__pycache__/
