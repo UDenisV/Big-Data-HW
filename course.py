@@ -1,4 +1,4 @@
-"""Local Spark and data cache shared by the four notebooks."""
+"""Настройка Spark и работа с локальным кешем данных."""
 
 import os
 import shutil

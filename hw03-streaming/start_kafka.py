@@ -1,4 +1,4 @@
-"""Start a local Kafka 3.7.2 KRaft broker on loopback."""
+"""Запускает локальный брокер Kafka 3.7.2 в режиме KRaft на 127.0.0.1."""
 
 import argparse
 import os
